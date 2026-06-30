@@ -1,0 +1,67 @@
+---
+import ConstructionAnimation from '../ConstructionAnimation.jsx';
+---
+
+<section id="inicio" class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+  <div class="grid-pattern"></div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+      <div class="reveal max-w-2xl">
+        <div class="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-widest text-amber-500 mb-4 before:block before:w-8 before:h-0.5 before:bg-amber-500">Proyectos y construcciones Holguín</div>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold leading-[1.1] tracking-tight text-white">
+          Obras que <span class="gradient-text">trascienden</span> generaciones
+        </h1>
+        <p class="mt-6 text-lg md:text-xl text-neutral-400 max-w-xl">
+          En PROCONSERH transformamos ideas en espacios sólidos. Especialistas en obras de ingeniería civil, diseños arquitectónicos y construcciones residenciales y comerciales en Holguín.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="#contacto" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-full bg-amber-500 text-black shadow-[0_0_24px_rgba(245,158,11,0.3)] hover:bg-amber-400 hover:-translate-y-0.5 transition-all duration-200">
+            Iniciar proyecto
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+          <a href="#proyectos" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold rounded-full border border-neutral-700 text-white hover:border-amber-500 hover:text-amber-500 hover:-translate-y-0.5 transition-all duration-200">Ver proyectos</a>
+        </div>
+
+        <div class="mt-12 grid grid-cols-3 gap-6 border-t border-white/10 pt-8">
+          <div>
+            <div class="text-2xl md:text-3xl font-bold text-white">15+</div>
+            <div class="text-sm text-neutral-500">Años de experiencia</div>
+          </div>
+          <div>
+            <div class="text-2xl md:text-3xl font-bold text-white">120+</div>
+            <div class="text-sm text-neutral-500">Proyectos entregados</div>
+          </div>
+          <div>
+            <div class="text-2xl md:text-3xl font-bold text-white">98%</div>
+            <div class="text-sm text-neutral-500">Clientes satisfechos</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal relative" style="transition-delay: 200ms;">
+        <div class="relative rounded-2xl overflow-hidden border border-white/10 bg-panel shadow-2xl shadow-amber-500/10">
+          <ConstructionAnimation client:load />
+        </div>
+
+        <div class="absolute -bottom-6 -left-6 bg-panel border border-white/10 rounded-xl p-4 shadow-xl hidden lg:block">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center text-amber-500">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <div>
+              <div class="text-sm font-semibold text-white">Certificación ISO</div>
+              <div class="text-xs text-neutral-500">Calidad garantizada</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="absolute bottom-0 left-0 right-0 h-32 bg-linear-to-t from-ink to-transparent pointer-events-none"></div>
+</section>

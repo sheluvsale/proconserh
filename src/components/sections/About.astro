@@ -1,0 +1,84 @@
+---
+import CountUp from '../CountUp.jsx';
+---
+
+<section id="nosotros" class="relative py-20 md:py-28">
+  <div class="grid-pattern"></div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <div class="reveal order-2 lg:order-1">
+        <div class="relative">
+          <div class="aspect-4/3 rounded-2xl overflow-hidden border border-white/10 bg-panel p-8 flex items-center justify-center relative">
+            <div class="grid-pattern opacity-50"></div>
+            <img
+              src="/images/logo/logo_proconserh.jpg"
+              alt="Logo PROCONSERH"
+              class="relative z-10 max-h-48 w-auto object-contain opacity-95"
+            />
+          </div>
+          <div class="absolute -bottom-8 -right-8 bg-panel border border-white/10 rounded-2xl p-6 shadow-xl hidden md:block">
+            <div class="text-4xl font-extrabold text-amber-500">15+</div>
+            <div class="text-sm text-neutral-400">años de trayectoria</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal order-1 lg:order-2">
+        <div class="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-widest text-amber-500 mb-4 before:block before:w-8 before:h-0.5 before:bg-amber-500">Quiénes somos</div>
+        <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">Proyectos y construcciones en Holguín</h2>
+        <p class="mt-5 text-lg text-neutral-400 max-w-2xl">
+          PROCONSERH es una empresa de construcción con experiencia en obras de ingeniería civil, diseños arquitectónicos y proyectos residenciales y comerciales en Holguín y toda Cuba.
+        </p>
+        <p class="mt-4 text-neutral-400">
+          Acompañamos cada etapa de la obra: desde el diseño inicial hasta la entrega final, garantizando calidad, cumplimiento de plazos y respeto por el presupuesto acordado.
+        </p>
+
+        <div class="mt-8 grid grid-cols-2 gap-4">
+          <div class="rounded-2xl bg-neutral-900 border border-neutral-800 p-6 transition-all duration-200 hover:border-neutral-700 hover:-translate-y-1">
+            <div class="w-10 h-10 rounded-lg bg-amber-500/20 flex items-center justify-center text-amber-500 mb-3">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <h3 class="font-semibold text-white">Seguridad integral</h3>
+            <p class="text-sm text-neutral-500 mt-1">Protocolos estrictos en cada obra.</p>
+          </div>
+          <div class="rounded-2xl bg-neutral-900 border border-neutral-800 p-6 transition-all duration-200 hover:border-neutral-700 hover:-translate-y-1">
+            <div class="w-10 h-10 rounded-lg bg-amber-500/20 flex items-center justify-center text-amber-500 mb-3">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <h3 class="font-semibold text-white">Eficiencia operativa</h3>
+            <p class="text-sm text-neutral-500 mt-1">Optimización de recursos y tiempos.</p>
+          </div>
+          <div class="rounded-2xl bg-neutral-900 border border-neutral-800 p-6 transition-all duration-200 hover:border-neutral-700 hover:-translate-y-1">
+            <div class="w-10 h-10 rounded-lg bg-amber-500/20 flex items-center justify-center text-amber-500 mb-3">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+              </svg>
+            </div>
+            <h3 class="font-semibold text-white">Calidad certificada</h3>
+            <p class="text-sm text-neutral-500 mt-1">Materiales y procesos validados.</p>
+          </div>
+          <div class="rounded-2xl bg-neutral-900 border border-neutral-800 p-6 transition-all duration-200 hover:border-neutral-700 hover:-translate-y-1">
+            <div class="w-10 h-10 rounded-lg bg-amber-500/20 flex items-center justify-center text-amber-500 mb-3">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="font-semibold text-white">Sostenibilidad</h3>
+            <p class="text-sm text-neutral-500 mt-1">Prácticas responsables con el medio ambiente.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-white/10 pt-12">
+      <CountUp client:load end={15} suffix="+" label="Años de experiencia" />
+      <CountUp client:load end={120} suffix="+" label="Proyectos completados" />
+      <CountUp client:load end={45} suffix="+" label="Colaboradores" />
+      <CountUp client:load end={98} suffix="%" label="Clientes satisfechos" />
+    </div>
+  </div>
+</section>
